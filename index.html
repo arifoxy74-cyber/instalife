@@ -1,11 +1,13 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<meta name="theme-color" content="#ffffff"><link rel="manifest" href="manifest.json">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.json">
 <title>InstaLife</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#fafafa;color:#171717;font-family:Arial,sans-serif}.app{max-width:520px;margin:auto;background:#fff;min-height:100vh;padding-bottom:65px}.top{height:55px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;border-bottom:1px solid #eee;position:sticky;top:0;background:#fff;z-index:3}.logo{font-family:Georgia,serif;font-size:27px;font-weight:bold;font-style:italic}.icon{border:0;background:none;font-size:23px;padding:5px}.stories{display:flex;gap:13px;overflow:auto;padding:13px;border-bottom:1px solid #eee}.story{min-width:66px;text-align:center;font-size:11px}.avatar{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:27px;background:linear-gradient(135deg,#ffd36a,#ee4b83,#9b59b6);padding:3px;margin:auto auto 5px}.avatar span{background:#fff;border-radius:50%;width:100%;height:100%;display:grid;place-items:center}.post{border-bottom:1px solid #eee;margin-bottom:12px}.posthead{display:flex;align-items:center;gap:9px;padding:10px 13px}.mini{width:34px;height:34px;border-radius:50%;background:#f3d5e3;display:grid;place-items:center;font-size:19px}.username{font-weight:bold;font-size:13px}.location{font-size:11px;color:#777;margin-top:2px}.photo{height:330px;display:grid;place-items:center;font-size:80px;background:linear-gradient(135deg,#f5d9e7,#d9e7f8);position:relative}.photo small{position:absolute;bottom:18px;font-size:14px;background:#ffffffbb;padding:8px 13px;border-radius:20px}.actions{display:flex;align-items:center;gap:13px;padding:8px 13px}.actions button{font-size:24px;border:0;background:none;padding:0}.likes,.caption,.comments{padding:0 13px 7px;font-size:13px}.caption b{margin-right:5px}.comments{color:#777}.nav{position:fixed;bottom:0;left:0;right:0;max-width:520px;margin:auto;height:58px;background:#fff;border-top:1px solid #ddd;display:flex;justify-content:space-around;align-items:center;z-index:5}.nav button{border:0;background:none;font-size:24px}.screen{display:none;padding:15px}.screen.active{display:block}.profiletop{display:flex;gap:20px;align-items:center}.bigavatar{width:82px;height:82px;border-radius:50%;background:#f6d5e4;display:grid;place-items:center;font-size:42px}.stats{display:flex;justify-content:space-around;text-align:center;flex:1;font-size:12px}.stats b{display:block;font-size:17px}.bio{font-size:13px;margin:14px 0}.btn{border:1px solid #ddd;border-radius:7px;padding:8px;background:#fafafa;font-weight:bold}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin-top:15px}.tile{height:115px;background:#f0dce8;display:grid;place-items:center;font-size:38px}.listitem{display:flex;align-items:center;gap:10px;padding:10px;border-bottom:1px solid #eee}.listitem .mini{width:42px;height:42px}.listitem button{margin-left:auto}.muted{color:#777;font-size:12px}.field{width:100%;padding:12px;border:1px solid #ddd;border-radius:8px;margin:7px 0}.primary{background:#3897f0;color:#fff;border:0;border-radius:8px;padding:11px 15px;font-weight:bold}.chatbubble{background:#eee;border-radius:15px;padding:10px 13px;margin:9px 0;max-width:85%;font-size:14px}.mine{background:#d8eaff;margin-left:auto}.tag{font-size:11px;color:#777}
+*{box-sizing:border-box}body{margin:0;background:#fafafa;color:#171717;font-family:Arial,sans-serif}.app{max-width:520px;margin:auto;background:#fff;min-height:100vh;padding-bottom:65px}.top{height:55px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;border-bottom:1px solid #eee;position:sticky;top:0;background:#fff;z-index:3}.logo{font-family:Georgia,serif;font-size:27px;font-weight:bold;font-style:italic}.icon{border:0;background:none;font-size:23px;padding:5px}.stories{display:flex;gap:13px;overflow:auto;padding:13px;border-bottom:1px solid #eee}.story{min-width:66px;text-align:center;font-size:11px}.avatar{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:27px;background:linear-gradient(135deg,#ffd36a,#ee4b83,#9b59b6);padding:3px;margin:auto auto 5px}.avatar span{background:#fff;border-radius:50%;width:100%;height:100%;display:grid;place-items:center}.post{border-bottom:1px solid #eee;margin-bottom:12px}.posthead{display:flex;align-items:center;gap:9px;padding:10px 13px}.mini{width:34px;height:34px;border-radius:50%;background:#f3d5e3;display:grid;place-items:center;font-size:19px}.username{font-weight:bold;font-size:13px}.location{font-size:11px;color:#777;margin-top:2px}.photo{height:330px;display:grid;place-items:center;font-size:80px;background:linear-gradient(135deg,#f5d9e7,#d9e7f8);position:relative}.photo small{position:absolute;bottom:18px;font-size:14px;background:#ffffffbb;padding:8px 13px;border-radius:20px}.actions{display:flex;align-items:center;gap:13px;padding:8px 13px}.actions button{font-size:24px;border:0;background:none;padding:0}.likes,.caption,.comments{padding:0 13px 7px;font-size:13px}.caption b{margin-right:5px}.comments{color:#777}.nav{position:fixed;bottom:0;left:0;right:0;max-width:520px;margin:auto;height:58px;background:#fff;border-top:1px solid #ddd;display:flex;justify-content:space-around;align-items:center;z-index:5}.nav button{border:0;background:none;font-size:24px}.screen{display:none;padding:15px}.screen.active{display:block}.profiletop{display:flex;gap:20px;align-items:center}.bigavatar{width:82px;height:82px;border-radius:50%;background:#f6d5e4;display:grid;place-items:center;font-size:42px}.stats{display:flex;justify-content:space-around;text-align:center;flex:1;font-size:12px}.stats b{display:block;font-size:17px}.bio{font-size:13px;margin:14px 0}.btn{border:1px solid #ddd;border-radius:7px;padding:8px;background:#fafafa;font-weight:bold}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin-top:15px}.tile{height:115px;background:#f0dce8;display:grid;place-items:center;font-size:38px}.listitem{display:flex;align-items:center;gap:10px;padding:10px;border-bottom:1px solid #eee}.listitem .mini{width:42px;height:42px}.listitem button{margin-left:auto}.muted{color:#777;font-size:12px}.field{width:100%;padding:12px;border:1px solid #ddd;border-radius:8px;margin:7px 0}.primary{background:#3897f0;color:#fff;border:0;border-radius:8px;padding:11px 15px;font-weight:bold}.chatbubble{background:#eee;border-radius:15px;padding:10px 13px;margin:9px 0;max-width:85%;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.mine{background:#d8eaff;margin-left:auto}.tag{font-size:11px;color:#777}.ai-button{width:100%;text-align:left;border:1px solid #d9c5ff;background:#f7f1ff;border-radius:12px;padding:13px;margin:8px 0;font-weight:bold;color:#5b35a5}.chatbar{display:flex;gap:7px;align-items:center}.chatbar .field{flex:1;min-width:0}.chatbar .primary{white-space:nowrap}.ai-note{font-size:11px;color:#777;margin:5px 0 12px}
 </style>
 </head>
 <body><div class="app">
@@ -16,11 +18,21 @@
 <section id="search" class="screen"><h3>Descobrir</h3><input class="field" id="searchbox" placeholder="Pesquisar pessoas..." oninput="renderPeople()"><div id="people"></div></section>
 <section id="create" class="screen"><h3>Criar publicação</h3><div class="muted">Compartilhe algo com seus seguidores fictícios.</div><textarea class="field" id="newcaption" rows="4" placeholder="Escreva uma legenda..."></textarea><select class="field" id="newemoji"><option>📸</option><option>🌅</option><option>🎤</option><option>🌸</option><option>☕</option><option>🎸</option></select><button class="primary" onclick="publish()">Compartilhar</button></section>
 <section id="profile" class="screen"><div class="profiletop"><div class="bigavatar" id="myemoji">🌷</div><div class="stats"><div><b id="postcount">0</b>publicações</div><div><b id="followers">128</b>seguidores</div><div><b id="following">46</b>seguindo</div></div></div><h3 id="myname">Seu perfil</h3><div class="bio" id="mybio">Vivendo histórias e colecionando momentos ✨</div><button class="btn" onclick="editProfile()">Editar perfil</button><div class="grid" id="mygrid"></div></section>
-<section id="messages" class="screen"><h3>Mensagens</h3><div id="chats"></div><div id="chatwindow" style="display:none"><button class="btn" onclick="closeChat()">← Voltar</button><h3 id="chatname"></h3><div id="chatlog"></div><input id="chatinput" class="field" placeholder="Mensagem..."><button class="primary" onclick="sendMessage()">Enviar</button></div></section>
+<section id="messages" class="screen">
+<h3>Mensagens</h3>
+<button class="ai-button" onclick="openAIChat()">✨ Conversar com a IA do InstaLife <span style="float:right">›</span><div class="muted" style="margin-top:5px">Tire dúvidas e converse com seu assistente inteligente.</div></button>
+<div id="chats"></div>
+<div id="chatwindow" style="display:none"><button class="btn" onclick="closeChat()">← Voltar</button><h3 id="chatname"></h3><div id="chatlog"></div><div class="chatbar"><input id="chatinput" class="field" placeholder="Mensagem..." onkeydown="if(event.key==='Enter')sendMessage()"><button class="primary" onclick="sendMessage()">Enviar</button></div></div>
+</section>
 </div>
 <nav class="nav"><button onclick="show('home')">⌂</button><button onclick="show('search')">⌕</button><button onclick="show('create')">⊕</button><button onclick="show('messages')">♡</button><button onclick="show('profile')">◉</button></nav>
 <script>
-const names=['Ana Clara','Beatriz','Mariana','Laura','Isabela','Sofia','Camila',' Júlia','Gabriela','Manuela','Lívia','Helena','Rafaela','Alice','Valentina','Lara','Luiza','Yasmin','Vitória','Clara','Eduarda','Nicole','Letícia','Melissa','Rebeca','Bruna','Amanda','Carolina','Bianca','Cecília','Pedro','Lucas','Gabriel','Matheus','Rafael','Guilherme','Enzo','Felipe','João','Caio','Thiago','Davi','Arthur','Bernardo','Henrique','Lorenzo','Miguel','Nicolas','Samuel','Daniel'];
+// CONFIGURACAO DO SUPABASE
+const SUPABASE_URL = "https://alkswarpndmtqbmhczhw.supabase.co";
+const SUPABASE_PUBLIC_KEY = "sb_publishable_CEiH9pA6xn1drBTu81HBOA_HEd15crY";
+const SUPABASE_FUNCTION_NAME = "Instalife-AI";
+
+const names=['Ana Clara','Beatriz','Mariana','Laura','Isabela','Sofia','Camila','Júlia','Gabriela','Manuela','Lívia','Helena','Rafaela','Alice','Valentina','Lara','Luiza','Yasmin','Vitória','Clara','Eduarda','Nicole','Letícia','Melissa','Rebeca','Bruna','Amanda','Carolina','Bianca','Cecília','Pedro','Lucas','Gabriel','Matheus','Rafael','Guilherme','Enzo','Felipe','João','Caio','Thiago','Davi','Arthur','Bernardo','Henrique','Lorenzo','Miguel','Nicolas','Samuel','Daniel'];
 const bios=['Apaixonada por música e viagens ✈️','Vivendo um dia de cada vez 🌻','Café, fotos e boas conversas ☕','Um pouco de tudo por aqui ✨','Sonhos grandes, coração leve 💗','Compartilhando meus momentos 📸','Música no último volume 🎶','A vida é feita de detalhes 🌸'];
 const emojis=['🌷','🦋','🌻','💜','🌸','🎧','🌙','☀️','🍓','🐚','⭐','🎀','🧸','🌼'];
 const people=Array.from({length:120},(_,i)=>({id:i,name:names[i%names.length]+(i>=50?' '+(i+1):''),user:'@'+names[i%names.length].toLowerCase().replaceAll(' ','')+(i+1),bio:bios[i%bios.length],emoji:emojis[i%emojis.length],followers:Math.floor(150+Math.random()*18000),following:i%2===0,personality:['engraçada','carinhosa','curiosa','extrovertida','romântica'][i%5]}));
@@ -29,12 +41,13 @@ let posts=[
 {user:people[9],emoji:'🎤',caption:'No meu lugar favorito: perto da música! 🎶',likes:512,comments:['Você arrasa!','Precisamos de mais vídeos assim']},
 {user:people[15],emoji:'☕',caption:'Pausa para respirar e agradecer. 🤎',likes:87,comments:['Perfeita!','Esse café parece ótimo ☕']}
 ];
-let myPosts=[], chatPerson=null, chats={};
-function show(id){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');if(id==='search')renderPeople();if(id==='messages')renderChats();if(id==='profile')renderProfile();}
+let myPosts=[], chatPerson=null, chats={}, aiChatHistory=[];
+
+function show(id){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');if(id==='search')renderPeople();if(id==='messages')renderChats();if(id==='profile')renderProfile()}
 function renderStories(){document.getElementById('stories').innerHTML='<div class="story"><div class="avatar"><span>🌷</span></div>Seu story</div>'+people.slice(0,15).map(p=>`<div class="story" onclick="openChat(${p.id})"><div class="avatar"><span>${p.emoji}</span></div>${p.name.split(' ')[0]}</div>`).join('')}
 function renderFeed(){document.getElementById('feed').innerHTML=[...myPosts,...posts].map((p,i)=>`<article class="post"><div class="posthead"><div class="mini">${p.user.emoji}</div><div><div class="username">${p.user.user||'@voce'}</div><div class="location">Brasil · agora</div></div></div><div class="photo">${p.emoji}<small>InstaLife</small></div><div class="actions"><button onclick="like(this)">♡</button><button onclick="comment(${i})">♧</button><button onclick="openChat(${p.user.id??0})">➤</button><span style="margin-left:auto">▱</span></div><div class="likes"><b>${p.likes} curtidas</b></div><div class="caption"><b>${p.user.user||'@voce'}</b>${p.caption}</div><div class="comments" id="comments${i}">Ver comentários · ${p.comments.length}</div></article>`).join('')}
 function like(b){b.textContent=b.textContent==='♡'?'♥':'♡';b.style.color=b.textContent==='♥'?'#e1306c':'#171717';let n=b.parentElement.nextElementSibling.querySelector('b');let v=parseInt(n.textContent);n.textContent=(b.textContent==='♥'?v+1:v-1)+' curtidas'}
-function comment(i){let c=prompt('Escreva seu comentário:');if(c){let p=[...myPosts,...posts][i];p.comments.push(c);document.getElementById('comments'+i).textContent='Ver comentários · '+p.comments.length;}}
+function comment(i){let c=prompt('Escreva seu comentário:');if(c){let p=[...myPosts,...posts][i];p.comments.push(c);document.getElementById('comments'+i).textContent='Ver comentários · '+p.comments.length}}
 function publish(){let caption=document.getElementById('newcaption').value.trim();if(!caption)return alert('Escreva uma legenda primeiro!');myPosts.unshift({user:{user:'@voce',emoji:'🌷'},emoji:document.getElementById('newemoji').value,caption,likes:0,comments:[]});document.getElementById('newcaption').value='';renderFeed();renderProfile();show('home');setTimeout(()=>alert('Sua publicação foi compartilhada!'),50)}
 function renderPeople(){let q=(document.getElementById('searchbox')?.value||'').toLowerCase();document.getElementById('people').innerHTML=people.filter(p=>(p.name+p.user).toLowerCase().includes(q)).slice(0,60).map(p=>`<div class="listitem"><div class="mini">${p.emoji}</div><div><b>${p.user}</b><div class="muted">${p.name} · ${p.followers.toLocaleString('pt-BR')} seguidores</div></div><button class="btn" onclick="follow(${p.id},this)">${p.following?'Seguindo':'Seguir'}</button></div>`).join('')}
 function follow(id,b){people[id].following=!people[id].following;b.textContent=people[id].following?'Seguindo':'Seguir';document.getElementById('following').textContent=46+people.filter(p=>p.following).length}
@@ -43,8 +56,49 @@ function editProfile(){let n=prompt('Como quer ser chamada?',document.getElement
 function renderChats(){document.getElementById('chats').innerHTML=people.slice(0,35).map(p=>`<div class="listitem" onclick="openChat(${p.id})"><div class="mini">${p.emoji}</div><div><b>${p.name}</b><div class="muted">${chats[p.id]?.at(-1)?.text||'Toque para conversar'}</div></div></div>`).join('')}
 function openChat(id){chatPerson=people[id]||people[0];document.getElementById('chatwindow').style.display='block';document.getElementById('chats').style.display='none';document.getElementById('chatname').textContent=chatPerson.name;renderChatlog();show('messages')}
 function closeChat(){document.getElementById('chatwindow').style.display='none';document.getElementById('chats').style.display='block';renderChats()}
-function renderChatlog(){document.getElementById('chatlog').innerHTML=(chats[chatPerson.id]||[{mine:false,text:'Oi! Que bom te ver por aqui 😊'}]).map(m=>`<div class="chatbubble ${m.mine?'mine':''}">${m.text}</div>`).join('')}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function renderChatlog(){document.getElementById('chatlog').innerHTML=(chats[chatPerson.id]||[{mine:false,text:'Oi! Que bom te ver por aqui 😊'}]).map(m=>`<div class="chatbubble ${m.mine?'mine':''}">${escapeHTML(m.text)}</div>`).join('')}
 function sendMessage(){let el=document.getElementById('chatinput'),t=el.value.trim();if(!t||!chatPerson)return;(chats[chatPerson.id]??=[]).push({mine:true,text:t});el.value='';renderChatlog();setTimeout(()=>{let replies=['Amei conversar com você! 💗','Sério? Me conta mais!','Hahaha, você é ótima 😂','Que legal! Também gosto disso.','Estou adorando te conhecer ✨','Nossa, concordo muito!'];chats[chatPerson.id].push({mine:false,text:replies[Math.floor(Math.random()*replies.length)]});renderChatlog()},900)}
+
+function openAIChat(){
+ chatPerson=null;
+ document.getElementById('chatwindow').style.display='block';
+ document.getElementById('chats').style.display='none';
+ document.getElementById('chatname').textContent='✨ IA do InstaLife';
+ document.getElementById('chatlog').innerHTML=aiChatHistory.length?aiChatHistory.map(m=>`<div class="chatbubble ${m.mine?'mine':''}">${escapeHTML(m.text)}</div>`).join(''):'<div class="chatbubble">Olá! 😊 Eu sou a IA do InstaLife. Como posso ajudar você hoje?</div>';
+ show('messages');
+}
+async function sendAIMessage(){
+ const el=document.getElementById('chatinput');
+ const message=el.value.trim();
+ if(!message)return;
+ el.value='';
+ aiChatHistory.push({mine:true,text:message});
+ renderAIChat();
+ const sendButton=document.querySelector('#chatwindow .primary');
+ sendButton.disabled=true;sendButton.textContent='...';
+ aiChatHistory.push({mine:false,text:'Estou pensando...'});
+ renderAIChat();
+ try{
+  const response=await fetch(`${SUPABASE_URL.replace(/\/+$/,'')}/functions/v1/${encodeURIComponent(SUPABASE_FUNCTION_NAME)}`,{
+   method:'POST',
+   headers:{'Content-Type':'application/json','apikey':SUPABASE_PUBLIC_KEY,'Authorization':`Bearer ${SUPABASE_PUBLIC_KEY}`},
+   body:JSON.stringify({message})
+  });
+  const data=await response.json();
+  if(!response.ok)throw new Error(data.error||data.message||`Erro HTTP ${response.status}`);
+  const reply=data.reply||data.message||'Não consegui gerar uma resposta agora.';
+  aiChatHistory[aiChatHistory.length-1]={mine:false,text:reply};
+ }catch(error){
+  aiChatHistory[aiChatHistory.length-1]={mine:false,text:'Não consegui conectar à IA agora. Verifique se a função Instalife-AI está publicada no Supabase e tente novamente. Detalhe: '+error.message};
+ }
+ renderAIChat();
+ sendButton.disabled=false;sendButton.textContent='Enviar';
+}
+function renderAIChat(){document.getElementById('chatlog').innerHTML=aiChatHistory.map(m=>`<div class="chatbubble ${m.mine?'mine':''}">${escapeHTML(m.text)}</div>`).join('')}
+const originalSendMessage=sendMessage;
+document.querySelector('#chatwindow .primary').onclick=function(){if(chatPerson===null)sendAIMessage();else originalSendMessage()};
+document.getElementById('chatinput').addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();if(chatPerson===null)sendAIMessage();else originalSendMessage()}});
 renderStories();renderFeed();renderProfile();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js');
 </script></body></html>
